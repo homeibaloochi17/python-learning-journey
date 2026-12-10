@@ -1,26 +1,72 @@
-# Python Learning Journey
+Python Learning Journey
 
-Hi! I'm Homeyra.
+Welcome to my Python learning repository!
 
-Welcome to my Python learning journey!
+I'm Homeyra Baloochi, an aspiring Python developer documenting my journey through programming, problem-solving, and hands-on projects.
 
-I'm currently learning Python programming and developing my skills through practical exercises and projects.
+This repository is where I practice Python, apply new concepts, and build projects as I progress.
 
-## What I'm Learning
-- Python fundamentals
-- Functions and loops
+## About Me
+
+- Currently learning Python programming.
+- Building projects through independent practice.
+- Improving my problem-solving and coding skills.
+- Learning Git and GitHub.
+- Interested in software development and continuous learning.
+
+## Skills & Technologies
+
+Currently Learning:
+
+- Python
+- Git and GitHub
+- Problem-solving
+- Writing clean and readable code
+
+## Python Concepts:
+
+- Variables and data types
+- Conditional statements
+- Loops
+- Functions
 - Lists and dictionaries
-- Object-Oriented Programming
-- Problem Solving
+- Modules and working with files
 
-## My Goals
-- Improve my Python skills
-- Build real-world projects
-- Learn Git and GitHub
-- Become a Python Developer
+## Featured Projects
 
-## Projects
-Projects and exercises will be added here as I progress.
-- [Day 12 - Number Guessing Game](Angela-Yu-100-Days/Day-12/)
-- 
-Thanks for visiting my repository!
+| Project | Description | Status |
+|---|---|---|
+| [Number Guessing Game](Angela-Yu-100-Days/Day-12/) | A Python game with two difficulty levels and limited guessing attempts. | Completed |
+
+## Repository Structure
+
+```text
+python-learning-journey/
+│
+├── Angela-Yu-100-Days/
+│   ├── README.md
+│   └── Day-12/
+│
+├── personal-projects/
+├── practice/
+└── notes/
+```
+
+## Learning Roadmap
+
+- [x] Python fundamentals
+- [x] Functions and loops
+- [x] Lists and dictionaries
+- [ ] Object-Oriented Programming
+- [ ] File handling and working with data
+- [ ] Build more independent Python projects
+
+## My Approach
+
+I believe in learning by doing. I try to understand each concept, solve problems independently, and build projects without simply copying solutions.
+
+I also review my code, learn from mistakes, and improve it step by step.
+
+---
+
+Learning every day, building with purpose, and improving one project at a time.
