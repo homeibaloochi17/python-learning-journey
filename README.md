@@ -51,7 +51,12 @@ python-learning-journey/
 ├── practice/
 └── notes/
 ```
+## Explore This Repository
 
+- [Angela Yu - 100 Days of Code](Angela-Yu-100-Days/)
+- [Personal Projects](personal-projects/)
+- [Practice Exercises](practice/)
+- [Programming Notes](notes/)
 ## Learning Roadmap
 
 - [x] Python fundamentals
