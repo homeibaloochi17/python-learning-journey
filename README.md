@@ -37,7 +37,12 @@ Currently Learning:
 | Project | Description | Status |
 |---|---|---|
 | [Number Guessing Game](Angela-Yu-100-Days/Day-12/) | A Python game with two difficulty levels and limited guessing attempts. | Completed |
+## Project Status
 
+| Project | Status |
+|---|---|
+| Number Guessing Game | Completed |
+| Next Python Project | Planned |
 ## Repository Structure
 
 ```text
