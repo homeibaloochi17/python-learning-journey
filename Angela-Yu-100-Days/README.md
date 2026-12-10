@@ -1,11 +1,30 @@
 # Angela Yu - 100 Days of Code
 
-This folder contains my exercises and projects from the 100 Days of Code Python Bootcamp.
+This repository contains my selected projects and learning progress from the 100 Days of Code: The Complete Python Pro Bootcamp by Angela Yu.
 
-## My Progress
+My goal is to strengthen my Python programming skills through practical projects, problem-solving, and independent coding.
 
-Currently working through the course.
+## Selected Projects
 
-## Goal
+| Day | Project | Status |
+|---|---|---|
+| Day 12 | Number Guessing Game | Completed |
 
-To improve my Python programming skills through daily practice and independent projects.
+## Concepts I'm Practicing
+
+- Python fundamentals
+- Functions and parameters
+- Loops and conditional statements
+- Lists and dictionaries
+- Problem-solving
+- Writing clean and readable code
+
+## My Approach
+
+I focus on understanding the concepts and building projects independently. I also compare my implementations with the course solutions to identify differences and improve my coding skills.
+
+More projects will be added as I progress.
+
+---
+
+*Learn, practice, build, and improve.*
