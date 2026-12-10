@@ -21,5 +21,5 @@ I'm currently learning Python programming and developing my skills through pract
 
 ## Projects
 Projects and exercises will be added here as I progress.
-
+- [Day 12 - Number Guessing Game](Angela-Yu-100-Days/Day-12/)
 Thanks for visiting my repository!
