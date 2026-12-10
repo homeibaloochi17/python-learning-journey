@@ -23,7 +23,7 @@ Currently Learning:
 - Problem-solving
 - Writing clean and readable code
 
-## Python Concepts:
+## Python Concepts I'm Practicing:
 
 - Variables and data types
 - Conditional statements
