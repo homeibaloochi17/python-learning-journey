@@ -39,4 +39,3 @@ Completed as a Python practice project.
 
 Created by me as part of my Python learning journey.
 This project helped me practice Python functions, loops, and data structures.
-This branch is created for testing new features.
