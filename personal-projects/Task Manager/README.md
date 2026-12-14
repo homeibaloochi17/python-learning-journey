@@ -39,3 +39,11 @@ Completed as a Python practice project.
 
 Created by me as part of my Python learning journey.
 This project helped me practice Python functions, loops, and data structures.
+## How to Run
+
+1. Make sure Python is installed.
+2. Open the project folder.
+3. Run the following command:
+
+```bash
+python task_manager.py
