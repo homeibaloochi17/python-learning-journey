@@ -1,6 +1,5 @@
 ## Task Manager
-
-A simple command-line Task Manager built with Python.
+A command-line Task Manager application built with Python. It allows users to manage their daily tasks by adding, viewing, editing, searching, completing, and deleting tasks.
 
 This project was created as a practice project to improve my Python programming skills and apply the concepts I have learned.
 
