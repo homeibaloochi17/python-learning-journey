@@ -50,13 +50,19 @@ Currently Learning:
 python-learning-journey/
 │
 ├── Angela-Yu-100-Days/
-├── Practice/
-│   └── README.md
-├── Personal_Project/
+│
+├── personal-projects/
 │   └── Task Manager/
 │       ├── task_manager.py
 │       └── README.md
-└── Notes/
+│
+├── practice/
+│
+├── notes/
+│
+├── .gitignore
+│
+└── README.md
 ```
 ## Explore This Repository
 
