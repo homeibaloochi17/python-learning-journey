@@ -43,24 +43,20 @@ Currently Learning:
 | Project | Description | Status |
 |---|---|---|
 | [Number Guessing Game](Angela-Yu-100-Days/Day-12/) | A Python game with two difficulty levels and limited guessing attempts. | Completed |
-## Project Status
-
-| Project | Status |
-|---|---|
-| Number Guessing Game | Completed |
-| Next Python Project | Planned |
+| [Task Manager](Personal_Project/Task%20Manager/) | A command-line task manager built with Python. | Completed |
 ## Repository Structure
 
 ```text
 python-learning-journey/
 │
 ├── Angela-Yu-100-Days/
-│   ├── README.md
-│   └── Day-12/
-│
-├── personal-projects/
-├── practice/
-└── notes/
+├── Practice/
+│   └── README.md
+├── Personal_Project/
+│   └── Task Manager/
+│       ├── task_manager.py
+│       └── README.md
+└── Notes/
 ```
 ## Explore This Repository
 
