@@ -1,12 +1,40 @@
-# Personal Projects
+## Task Manager
 
-This folder contains my own programming projects.
+A simple command-line Task Manager built with Python.
 
-## My Goals
+This project was created as a practice project to improve my Python programming skills and apply the concepts I have learned.
 
-- Build practical Python applications.
-- Improve problem-solving skills.
-- Write clean and readable code.
-- Develop independent projects.
+## Features
 
-More projects will be added as I progress.
+- Add new tasks
+- Display all tasks
+- Show task summary
+- Mark tasks as completed
+- Delete tasks
+- Search for tasks
+- Edit task titles
+
+## Technologies Used
+
+- Python
+- Lists
+- Dictionaries
+- Functions
+- Loops
+- Conditional Statements
+
+## How to Run
+
+1. Clone this repository.
+2. Open the project folder.
+3. Run the Python file:
+
+python task_manager.py
+
+## Project Status
+
+Completed as a Python practice project.
+
+## Author
+
+Created by me as part of my Python learning journey.
