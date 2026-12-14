@@ -36,7 +36,6 @@ Currently Learning:
 - Loops
 - Functions
 - Lists and dictionaries
-- Modules and working with files
 
 ## Featured Projects
 
