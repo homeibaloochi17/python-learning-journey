@@ -43,7 +43,7 @@ Currently Learning:
 | Project | Description | Status |
 |---|---|---|
 | [Number Guessing Game](Angela-Yu-100-Days/Day-12/) | A Python game with two difficulty levels and limited guessing attempts. | Completed |
-| [Task Manager](Personal_Project/Task_Manager/) | A command-line task manager built with Python. | Completed |
+| [Task Manager](personal-projects/Task%20Manager/) | A command-line task manager built with Python. | Completed |
 ## Repository Structure
 
 ```text
